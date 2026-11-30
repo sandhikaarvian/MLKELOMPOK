@@ -1,0 +1,10 @@
+﻿streamlit
+pandas
+numpy
+matplotlib
+openpyxl
+altair
+plotly
+bokeh
+pydeck
+scikit-learn
